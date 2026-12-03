@@ -1,0 +1,1 @@
+2025-12-04 | Day 0 | Playwright project + agents installed, sample test green, CI moved to root | Next: Day 1
