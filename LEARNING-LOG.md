@@ -1,1 +1,1 @@
-2025-12-04 | Day 0 | Playwright project + agents installed, sample test green, CI moved to root | Next: Day 1
+2025-12-04 | Day 0 | Playwright project + agents installed, sample test green, CI moved to root. Lesson: GitHub repo must be SHA-1 (default). SHA-256 broke push + Actions checkout. Recreated repo.  | Next: Day 1
